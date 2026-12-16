@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mggolem",
+  "version": "${version}",
+  "name": "Machine Gun Iron Golem",
+  "description": "Iron golems rapid-fire at nearby villagers with a machine gun.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.mggolem.MGGolemMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
